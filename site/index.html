@@ -12,7 +12,7 @@
   <meta property="og:url" content="https://laurits.me/">
   <meta property="og:site_name" content="Laurits Fredsgaard Larsen">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/css/site.css?v=20261105-final">
+  <link rel="stylesheet" href="/css/site.css?v=20261109">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -43,7 +43,7 @@
               <article>
                 <h3><a href="https://mjordahn.github.io/atom-jepa-website/atom-jepa-bio.html">Atom-JEPA-Bio</a></h3>
                 <p class="publication__venue">Model contribution</p>
-                <p class="publication__summary">I optimized and ran Atom-JEPA-Bio’s second-stage training on LUMI’s AMD GPUs. We completed ten epochs in about ten hours on four nodes.</p>
+                <p class="publication__summary">I optimized and ran Atom-JEPA-Bio’s second-stage training on LUMI’s AMD GPUs, using mixed precision and custom ROCm/Triton kernels. Combining self-supervised learning with experimental bioassay supervision gave state-of-the-art ADMET prediction performance.</p>
                 <p class="publication__links"><a href="https://mjordahn.github.io/atom-jepa-website/atom-jepa-bio.html">Blog post ↗</a> <span aria-hidden="true">/</span> <a href="https://huggingface.co/atom-jepa/atom-jepa">Model ↗</a> <span aria-hidden="true">/</span> <a href="https://github.com/khelverskovp/atom-jepa">Code ↗</a></p>
               </article>
             </li>
@@ -80,7 +80,7 @@
                 <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=HjUEfBUAAAAJ&amp;citation_for_view=HjUEfBUAAAAJ:eQOLeE2rZwMC">Calibrated Uncertainty Quantification on TDC ADMET: What Can Be Resolved Across 22 Datasets?</a></h3>
                 <p class="publication__authors"><i>Laurits Fredsgaard</i>, Michael Riis Andersen, Mikkel N. Schmidt</p>
                 <p class="publication__venue">AIDaR Workshop at NeurIPS. Camera-ready version forthcoming.</p>
-                <p class="publication__summary">Across 22 ADMET datasets, we compare eleven calibrated prediction pipelines for accuracy and uncertainty estimates. We test whether the apparent differences between methods hold up across chemical splits, model seeds, and smaller evaluations.</p>
+                <p class="publication__summary">Across 22 ADMET datasets, we compare eleven calibrated prediction pipelines for accuracy and uncertainty estimates. Neural ensembles perform more consistently across tasks, while LightGBM leads on many individual assays.</p>
                 <p class="publication__links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=HjUEfBUAAAAJ&amp;citation_for_view=HjUEfBUAAAAJ:eQOLeE2rZwMC">Scholar entry ↗</a> <span aria-hidden="true">/</span> <a href="https://aidar-workshop.github.io/2026/">Workshop ↗</a></p>
               </article>
             </li>
@@ -113,7 +113,7 @@
                 <h3><a href="https://openreview.net/forum?id=czLvGKXBuN">ICICLE: In-Context Inference for Curve-Learning Extrapolation</a></h3>
                 <p class="publication__authors"><i>Laurits Fredsgaard</i>, Michael Riis Andersen, Mikkel N. Schmidt</p>
                 <p class="publication__venue">AXIOM: Foundations of Efficient Deep Learning — NeurIPS Workshop. Camera-ready version forthcoming.</p>
-                <p class="publication__summary">Building on <a href="https://arxiv.org/abs/2310.20447">LC-PFN ↗</a> and <a href="https://arxiv.org/abs/2404.16795">FT-PFN ↗</a>, I developed a model that predicts learning curves to guide which training runs to pause or resume. Its encoder handles varying numbers of hyperparameters without fixed-length padding. ICICLE integrates with Ray Tune.</p>
+                <p class="publication__summary">I developed ICICLE for resource-efficient hyperparameter tuning, building on <a href="https://arxiv.org/abs/2310.20447">LC-PFN ↗</a> and <a href="https://arxiv.org/abs/2404.16795">FT-PFN ↗</a> with a new embedding for more hyperparameters. It integrates with Ray Tune for parallel trials and found better configurations within fixed training budgets on QuickTune.</p>
                 <p class="publication__links"><a href="https://openreview.net/forum?id=czLvGKXBuN">OpenReview ↗</a> <span aria-hidden="true">/</span> <a href="https://axiom-neurips2026.github.io/">Workshop ↗</a></p>
               </article>
             </li>
@@ -160,15 +160,15 @@
     <div class="context" id="experience">
       <section aria-labelledby="experience-title">
         <h2 id="experience-title">Scientific applications</h2>
-        <p>At LEO Pharma, I extended an existing Django/React application for omics data and built RNA-seq analysis pipelines, working with domain experts on the tools they needed.</p>
+        <p>At LEO Pharma, I extended an existing omics application with mappings among transcripts, genes and proteins, implemented views requested by scientists, and set up RNA-seq analysis pipelines.</p>
         <p>For <a href="https://dassco.dk/">DaSSCo’s digitisation of natural history specimens ↗</a>, I created a <a href="https://github.com/lauritsf/pinned-datamatrix-label-generator">Python package for printable Data Matrix labels ↗</a> for pinned insects and extended existing camera-control and imaging software.</p>
-        <p>I scaled multi-node training of NequIP and Allegro interatomic potentials on LUMI. I also built <a href="https://github.com/lauritsf/boltz-lumi">boltz-lumi ↗</a>, which adds ROCm kernels for Boltz-2 inference on AMD GPUs.</p>
+        <p>I scaled multi-node training of NequIP and Allegro interatomic potentials on LUMI. I also built <a href="https://github.com/lauritsf/boltz-lumi">boltz-lumi ↗</a>, which adds ROCm kernels for Boltz-2 protein-ligand structure prediction on AMD GPUs.</p>
       </section>
       <section aria-labelledby="education-title">
         <h2 id="education-title">Education &amp; research</h2>
-        <p>MSc and BSc in Molecular Biomedicine, and BSc in Machine Learning &amp; Data Science, University of Copenhagen.</p>
-        <p>My experimental experience includes vaccine antigen cloning, expression, and purification.</p>
-        <p>My submitted PhD thesis is titled “Uncertainty and Evaluation in Molecular Machine Learning”. I am awaiting my defense.</p>
+        <p>BSc in Machine Learning &amp; Data Science, and MSc and BSc in Molecular Biomedicine, University of Copenhagen.</p>
+        <p>My undergraduate projects with Wouter Boomsma covered protein inverse folding with a 3D U-Net and mutation-effect prediction with DeepSequence-inspired variational autoencoders.</p>
+        <p>My submitted PhD thesis is titled “Uncertainty and Evaluation in Molecular Machine Learning”.</p>
       </section>
       <section id="teaching" aria-labelledby="teaching-title">
         <h2 id="teaching-title">Teaching</h2>
