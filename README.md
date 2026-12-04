@@ -12,8 +12,6 @@ I hold degrees in Machine Learning & Data Science and Molecular Biomedicine.
 My experience includes experimental work on vaccine antigens and scientific
 software development at LEO Pharma.
 
-I am interested in ML scientist and research engineer roles in Copenhagen.
-
 [Work and publications](https://laurits.me/) ·
 [LinkedIn](https://www.linkedin.com/in/lauritsfredsgaard) ·
 [Email](mailto:contact@laurits.me)
